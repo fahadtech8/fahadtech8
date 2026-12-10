@@ -1,6 +1,6 @@
 {
   "version_name": "67",
-  "force_update": false,
+  "force_update": true,
   "title": "FD YouTube V67 Update Available!",
   "message": "A new version of FD YouTube (V67) is ready.\n\nWhat's New in V67:\n• Fixed background thread crash on ad resume\n• Configurable ad cooldown & rotation hours via JSON\n• 24-hour rotating multi-ad video support (auto-loops)\n• MicroG Add Account download popup fix",
   "download_url": "https://github.com/fahadtech8/fd-releases/releases/download/v67/FD_YouTube_v67.apk",
