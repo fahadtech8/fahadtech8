@@ -1,18 +1,54 @@
 {
-  "version_name": "64",
+  "version_name": "67",
   "force_update": false,
-  "title": "FD YouTube Update Available!",
-  "message": "A new version of FD YouTube is available.\n\nWhat's New in V64:\n• Default Anti-Buffering Client (Android VR) enabled\n• Zero buffering & instant smooth video loading\n• MicroG warning popups completely removed\n• Official In-Video Ad with instant play resume\n• Clean UI, ad-free experience & improved stability",
-  "download_url": "https://github.com/fahadtech8/fahadtech8/releases/download/v64/FD_YouTube_v64.apk",
-  "update_url": "https://github.com/fahadtech8/fahadtech8/releases/download/v64/FD_YouTube_v64.apk",
+  "title": "FD YouTube V67 Update Available!",
+  "message": "A new version of FD YouTube (V67) is ready.\n\nWhat's New in V67:\n• Fixed background thread crash on ad resume\n• Configurable ad cooldown & rotation hours via JSON\n• 24-hour rotating multi-ad video support (auto-loops)\n• MicroG Add Account download popup fix",
+  "download_url": "https://github.com/fahadtech8/fd-releases/releases/download/v67/FD_YouTube_v67.apk",
+  "update_url": "https://github.com/fahadtech8/fd-releases/releases/download/v67/FD_YouTube_v67.apk",
   "btn_update_text": "Update Now",
   "btn_cancel_text": "Later",
+  "ad_interval_hours": 24,
+  "rotation_hours": 24,
+  "video_ads": [
+    {
+      "enabled": true,
+      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
+      "action_url": "https://thefahad.in",
+      "title": "Sponsored Ad 1",
+      "cta_text": "Visit Website",
+      "skip_seconds": 30
+    },
+    {
+      "enabled": true,
+      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
+      "action_url": "https://thefahad.in",
+      "title": "Sponsored Ad 2",
+      "cta_text": "Visit Website",
+      "skip_seconds": 30
+    },
+    {
+      "enabled": true,
+      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
+      "action_url": "https://thefahad.in",
+      "title": "Sponsored Ad 3",
+      "cta_text": "Visit Website",
+      "skip_seconds": 30
+    },
+    {
+      "enabled": true,
+      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
+      "action_url": "https://thefahad.in",
+      "title": "Sponsored Ad 4",
+      "cta_text": "Visit Website",
+      "skip_seconds": 30
+    }
+  ],
   "video_ad": {
     "enabled": true,
     "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
-    "action_url": "https://fahadtech8.github.io",
+    "action_url": "https://thefahad.in",
     "title": "Sponsored Ad",
-    "cta_text": "Download More Apps",
-    "skip_seconds": 20
+    "cta_text": "Visit Website",
+    "skip_seconds": 30
   }
 }
