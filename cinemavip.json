@@ -1,9 +1,9 @@
 {
-  "version_name": "3.2.1",
+  "version_name": "2.0.0",
   "force_update": false,
-  "title": "Cinema VIP 3.2.1 Update Available!",
-  "message": "A new version of Cinema VIP (3.2.1) is ready.\n\nWhat's New in 3.2.1:\n• Background download support (Foreground Service + WakeLock)\n• Auto-saves downloaded videos to File Manager (Downloads/CinemaVIP)\n• High-speed streaming servers & stability boost",
-  "update_url": "https://github.com/fahadtech8/fd-releases/releases/download/cinema-v3.2.1/Cinema_VIP_3.2.1_Patched.apk",
+  "title": "Cinema VIP 2.0.0 Update Available!",
+  "message": "A new version of Cinema VIP (2.0.0) is ready.\n\nWhat's New in 2.0.0:\n• Background download support (Foreground Service + WakeLock)\n• Auto-saves downloaded videos to File Manager (Downloads/CinemaVIP)\n• High-speed streaming servers & stability boost",
+  "update_url": "https://github.com/fahadtech8/fd-releases/releases/download/cinema-v2.0.0/Cinema_VIP_2.0.0_Patched.apk",
   "btn_update_text": "Update Now",
   "btn_cancel_text": "Later",
   "promotion": {
